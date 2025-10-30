@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Head Tail Recursion</title>
+  </head>
+  <body>
+    <h3>Head Tali recursion</h3>
+    <script>
+      function colors() {
+        let data = 40;
+        if (true) {
+          console.log(data*40);
+          
+        }
+        else{
+          console.log(data/40);
+          
+        }
+      }
+
+      function fruits() {
+        colors();
+      }
+      function Days() {
+        fruits();
+      }
+      function topFunction() {
+        Days();
+      }
+      topFunction();
+    </script>
+  </body>
+</html>
